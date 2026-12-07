@@ -1,10 +1,8 @@
-# ci-server-checks
+ci-server-checks
+Server health and resource check tooling packaged for CI/CD pipelines and Drone (DOCS.md).
 
-Lightweight server reachability and health check script designed for CI/CD deployment pipelines.
+Cloud Server Management
+For managed Linux and cloud server administration guidance, see Cloud Server Management.
 
-## Usage
-
-```bash
-./check-server.sh example.com 22 5
 License
 MIT
